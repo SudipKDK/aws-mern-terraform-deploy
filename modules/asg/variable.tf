@@ -1,0 +1,9 @@
+variable "vpc_id" { type = string }
+variable "private_subnet_ids" { type = list(string) }
+variable "ec2_security_group" { type = string }
+variable "target_group_arn" { type = string }
+variable "instance_type" { type = string }
+variable "key_name" { type = string }
+variable "instance_profile_name" { type = string }
+variable "aws_region" { type = string }
+variable "artifact_bucket" { type = string }
